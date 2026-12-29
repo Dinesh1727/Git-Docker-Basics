@@ -1,4 +1,4 @@
-
+# Beginner Notes API built with Flask and Docker
 from flask import Flask, jsonify
 
 app = Flask(__name__)
